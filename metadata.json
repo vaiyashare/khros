@@ -1,0 +1,6 @@
+{
+  "name": "Bangla Expense Tracker AI",
+  "description": "একটি এআই-চালিত আয়-ব্যয় ট্র্যাকার যেখানে বাংলা ভয়েস বা টেক্সট লিখে সহজে হিসাব রাখা যায়।",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
